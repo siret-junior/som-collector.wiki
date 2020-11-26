@@ -8,25 +8,25 @@ Tím se vygeneruje soubor `result_<UZIVATELSKE_JMENO>.csv` s veškerými logy od
 
 ## Legenda
 Popis jednotlivých sloupců:
-* type - typ uzivatelske akce
-* display_type - typ displeje ze ktereho byla vykonana uzivatelska akce
-* user - jmeno prihlaseneho uzivatele
-* current_search_iteration - displej od posledniho zadani textoveho dotazu
-* target_overall_iteration - displej od zacatku hledani daneho obrazku
-* timestamp - cas dane akce [ms]
-* time_spent - rozdil mezi posledni a aktualni akci [s]
-* target_id - id hledaneho obrazku
-* target_shot - id sceny s hledanym obrazkem
-* target_video - id videa s hledanym obrazkem
-* target_score - score hledaneho obrazku po aplikaci taxtoveho dotazu/feedbacku
-* target_rank - rank hledaneho obrazku po aplikaci taxtoveho dotazu/feedbacku
-* text_query - textovy dotaz, kterym bylo zahajeno hledani
+* type - typ uživatelské interakce
+* display_type - typ displeje, ze kterého byla vykonána uživatelská akce
+* user - jméno uživatele
+* current_search_iteration - displej od posledního zadání textového dotazu
+* target_overall_iteration - displej od začátku hledání daného obrázku
+* timestamp - čas dané akce [ms]
+* time_spent - rozdil mezi poslední a aktuální akcí [s]
+* target_id - id hledaného obrázku
+* target_shot - id scény s hledaným obrázkem
+* target_video - id videa s hledaným obrázkem
+* target_score - score hledaného obrázku po aplikaci textového dotazu/feedbacku
+* target_rank - rank hledaného obrázku po aplikaci textového dotazu/feedbacku
+* text_query - textový dotaz, kterým bylo zahájeno hledání
 
-Pote nasleduje informace o jednotlivych obrazcich z displeje, kde X predstavuje X-ty obrazek od leveho horniho rohu cislovane po radcich.
-* DX_id - id obrazku
-* DX_shot -  id sceny s danym obrazkem
-* DX_video -  id videa s danym obrazkem
-* DX_is_selected - zda dany obrazek byl vybran uzivatelem
-* DX_distance_to_target - kosinova vzdalenost k hledanemu obrazku
-* DX_score - score obrazku po aplikaci taxtoveho dotazu/feedbacku
+Poté následují informace o jednotlivých obrázcích z displeje, kde X představuje X-tý obrázek od levého horního rohu číslované po řádcích.
+* DX_id - id obrázku
+* DX_shot -  id scény s daným obrázkem
+* DX_video -  id videa s daným obrázkem
+* DX_is_selected - zda daný obrázek byl vybrán uživatelem
+* DX_distance_to_target - kosinová vzdálenost k hledanému obrázku
+* DX_score - score obrázku po aplikaci textového dotazu/feedbacku
 
