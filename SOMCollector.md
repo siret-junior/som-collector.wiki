@@ -26,13 +26,13 @@ TODO: Pokud jste viděli na obrzáku XXX pak by mohl vypadat dotaz nějak takhle
 ### Zpětná vazba 
 Zpětná vazba je poskytována následovně:
 * nejprve si pozorně prohlédněte obrázky v mřížce
-* pokud vám obrázek přijde podobný hledanému, označte jej levým kliknutím myši,
+* pokud vám obrázek přijde podobný hledanému, označte jej levým kliknutím myši (po kliknutí se na obrázku ukáže zelený trojúhelník v levém horním rohu, viz obrázek níže),
 * po výběru nejpodobnějších obrázků klikněte na tlačítko **Next display**, čímž se přepočítá mřížka výsledků.
 
-TODO: Jak vypada olajkovany obrazek
+![Pokud kliknete na obrázek levým tlačítkem myši, v levém horním rohu se zobrazí zelený trojúhelník](https://github.com/Anophel/SOMCollector/blob/testing/media/frame.jpg)
 
 ### Nalezení hledaného snímku
-Pokud si myslíte, že jste nalezli hledaný obrázek nebo obrázek ze stejného videa/scény, pak klikněte na tlačítko "S" (submit), které se vám zobrazí při najetí myši nad obrázek. Poté se vám zobrazí informace, zda byl obrázek přesně ten hledaný, nebo je alespoň z hledané scény nebo videa.
+Pokud si myslíte, že jste nalezli hledaný obrázek nebo obrázek ze stejného videa/scény, pak klikněte na tlačítko "S" (submit), které se vám zobrazí při najetí myši nad obrázek (tlačítko "S" je vidět například na obrázku výše). Poté se vám zobrazí informace, zda byl obrázek přesně ten hledaný, nebo je alespoň z hledané scény nebo videa.
 
 TODO: Screenshot co se ukaze kdyz spravne submitnu
 
@@ -46,6 +46,8 @@ TODO : screenshot
 Pokud obrázek nemůžete najít, nepropadejte depresi a posuňte se na další hledaný obrázek! I nenalezení obrázku pro nás má nedocenitelnou hodnotu a pomůže nám v dalším vylepšování. 
 
 
+## Cíl hledání
+Aby pro nás byla data od daného uživatele relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, zda byste vyplnili alespoň dvacet hledání. Ideálních by bylo padesát, ale chápeme, že máte i jiné povinnosti než náš sběr dat, takže se na Vás nebudeme zlobit, pokud to bude méně. Ale aspoň těch dvacet, to by bylo fajn.
 
 TODO: TEST RUN!!
 
