@@ -14,7 +14,7 @@ Popis jednotlivých sloupců:
 * current_search_iteration - displej od posledního zadání textového dotazu
 * target_overall_iteration - displej od začátku hledání daného obrázku
 * timestamp - čas dané akce [ms]
-* time_spent - rozdil mezi poslední a aktuální akcí [s]
+* time_spent - rozdíl mezi poslední a aktuální akcí [s]
 * target_id - id hledaného obrázku
 * target_shot - id scény s hledaným obrázkem
 * target_video - id videa s hledaným obrázkem
