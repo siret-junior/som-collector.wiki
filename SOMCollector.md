@@ -45,3 +45,7 @@ TODO : screenshot
 ### Cena útěchy
 Pokud obrázek nemůžete najít, nepropadejte depresi a posuňte se na další hledaný obrázek! I nenalezení obrázku pro nás má nedocenitelnou hodnotu a pomůže nám v dalším vylepšování. 
 
+
+
+TODO: TEST RUN!!
+TODO: aby vyplnili alespon 20 + nejaky screenshot pocitadla az bude
