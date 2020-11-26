@@ -57,9 +57,9 @@ TODO: screenshot target image testovacího kola
 Poté kliknutím na **Nové hledání** začínají testovací kola. Po těchto testovacích kolech se znovu zobrazí stejný obrázek jako na obrázku výše. Ten již znamená, že následující kolo bude naostro. Poté znovu kliknutím na **Nové hledání** začne první hledání, které se již bude počítat do sběru dat. Tak hodně štěstí a šťastnou ruku!
 
 ## Cíl hledání
-Vaším cílem bude nasbírat co nejvíce zkušeností a tím se dostat do co nejvyšší úrovně. Můžete dokonce soutěžit se svými přáteli nebo kolegy, kdo se dostal do vyšší úrovně. V jednom hladání dostanete 3 body za správně nalezený obrázek, 2 body za jiný obrázek z hledané scény a 1 bod za obrázek z videa. Pokud netipnete správný obrázek, tak se nic neděje a můžete hledat dál a získat i zbylé body. Aby pro nás byla data od Vás relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, zda byste dosáhli aspoň desáté úrovně. Pokud jste ale opravdoví hledači, tak se nezaleknete výzvy a dosáhnete aspoň sedmnácté úrovně. :-) 
+Vaším cílem bude nasbírat co nejvíce zkušeností, a tím se dostat do co nejvyšší úrovně. Můžete dokonce soutěžit se svými přáteli nebo kolegy, kdo se dostal do vyšší úrovně. V jednom hledání dostanete 3 body za správně nalezený obrázek, 2 body za jiný obrázek z hledané scény a 1 bod za obrázek z videa. Pokud netipnete správný obrázek, tak se nic neděje a můžete hledat dál a získat i zbylé body. Aby pro nás byla data od Vás relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, zda byste dosáhli aspoň desáté úrovně. Pokud jste ale opravdoví hledači, tak se nezaleknete výzvy a dosáhnete aspoň sedmnácté úrovně. :-) 
 
-Navíc pokaždé když se vám zvýší úroveň, tak se vám zobrazí statistiky, jak si vedete.
+Navíc pokaždé když se Vám zvýší úroveň, tak se Vám zobrazí statistiky, jak si vedete.
 
 TODO : screenshot počítadla a statistik
 
