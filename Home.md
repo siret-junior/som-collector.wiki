@@ -1,4 +1,4 @@
-# SOMCollector
+# Úvod
 SOMCollector je pomocný software vyvíjený na MFF UK pod výzkumným týmem SIRET. Hlavním záměrem tohoto software je nasbírat data od reálných uživatelů, která pomohou k vytvoření modelu chování reálného uživatele pomocí nejnovějších trendů v oblasti strojového učení. **Veškerý sběr dat je anonymní.**
 
 ## Přihlášení do SOMCollectoru
