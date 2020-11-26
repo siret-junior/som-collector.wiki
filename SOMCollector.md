@@ -53,7 +53,7 @@ Jelikož chceme, abyste se cítili pevní v kramflecích, přichystali jsme pro 
 TODO: screenshot target image testovacího kola
 
 
-Poté kliknutím na **New search** začínají testovací kola. Po těchto testovacích kolech se znovu obrazí stejný obrázek jako na obrázku výše. Ten již znamená, že následující kolo bude naostro.Poté znovu kliknutím na **New search** začne první hledání, které se již bude počítat do sběru dat. Tak hodně štěstí a šťastnou ruku!
+Poté kliknutím na **New search** začínají testovací kola. Po těchto testovacích kolech se znovu obrazí stejný obrázek jako na obrázku výše. Ten již znamená, že následující kolo bude naostro. Poté znovu kliknutím na **New search** začne první hledání, které se již bude počítat do sběru dat. Tak hodně štěstí a šťastnou ruku!
 
 ## Cíl hledání
 Aby pro nás byla data od daného uživatele relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, zda byste vyplnili alespoň dvacet hledání. Ideálních by bylo padesát, ale chápeme, že máte i jiné povinnosti než náš sběr dat, takže se na Vás nebudeme zlobit, pokud to bude méně. Ale aspoň těch dvacet, to by bylo fajn. TODO : Dopsat vyplneni uvidi na pocitadle+ screenshot
