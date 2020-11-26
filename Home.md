@@ -2,14 +2,16 @@
 SOMCollector je pomocný software vyvíjený na MFF UK pod výzkumným týmem SIRET. Hlavním záměrem tohoto software je nasbírat data od reálných uživatelů, která pomohou k vytvoření modelu chování reálného uživatele pomocí nejnovějších trendů v oblasti strojového učení. **Veškerý sběr dat je anonymní.**
 
 ## Přihlášení do SOMCollectoru
-Pro přihlášení potřebujete unikátní jméno a heslo. Pokud Vám jméno a heslo dosud nebylo poskytnuto, kontaktujte nás prosím na emailové adrese XXX (TODO).
+Pro přihlášení potřebujete unikátní **jméno a heslo**. Pokud Vám jméno a heslo dosud nebylo poskytnuto, kontaktujte nás prosím na emailové adrese XXX (TODO).
 
 ## Sběr dat
 Po přihlášení se vám zobrazí tato stránka:
 
 TODO: pridat screenshot hlavni stranky
 
-Stránka se skládá z dotazovacího panelu (vlevo) a mřížky výsledků. Vaší úlohou je nalézt obrázek zobrazený v oknu ''target image'', který se nachází na dotazovacím panelu. Software poskytuje dva způsoby vyhledávání:
+Stránka se skládá z dotazovacího panelu (vlevo) a mřížky výsledků (uprostřed & vpravo). Vaší úlohou je nalézt obrázek zobrazený v oknu ''target image'' v dolním rohu dotazovacího panelu. 
+
+Software poskytuje dva způsoby vyhledávání:
 1. textový dotaz
 2. zpětná vazba
 Osvědčenou strategií je začínat dotaz pomocí textového dotazu (TODO: přidat příklad keywordů z printscreenu) a následně pokračovat pomocí poskytování zpětné vazby. 
@@ -31,3 +33,7 @@ Pokud si myslíte, že jste nalezli hledaný obrázek nebo obrázek ze stejného
 
 ### Nový dotaz
 Pokud jste našli hledaný obrázek nebo jste již frustrovaní z toho stávajícího, pak použijte tlačítko ''New search'' pro načtení dalšího hledaného obrázku.
+
+
+### Cena útěchy
+Pokud obrázek nemůžete najít, nezoufejte a posuňte se dál! I nenalezení obrázku pro nás má cenou hodnotu!
