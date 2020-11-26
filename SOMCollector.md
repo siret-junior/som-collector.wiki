@@ -48,4 +48,7 @@ Pokud obrázek nemůžete najít, nepropadejte depresi a posuňte se na další 
 
 
 TODO: TEST RUN!!
+
 TODO: aby vyplnili alespon 20 + nejaky screenshot pocitadla az bude
+
+TODO : tlacitko ISSUE popsat
