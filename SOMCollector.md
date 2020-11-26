@@ -41,16 +41,17 @@ Pokud jste našli hledaný obrázek nebo jste již frustrovaní z toho stávají
 
 TODO : screenshot
 
+### Issue
+Pokud se Vám zobrazená mřížka výsledků nelíbí (výsledky nejsou relevantní), dejte nám vědět! I tento způsob feedbacku je pro nás důležitý, stačí kliknout na tlačítko **Issue** v levém dolním rohu.
+
 
 ### Cena útěchy
-Pokud obrázek nemůžete najít, nepropadejte depresi a posuňte se na další hledaný obrázek! I nenalezení obrázku pro nás má nedocenitelnou hodnotu a pomůže nám v dalším vylepšování. 
+Pokud obrázek nemůžete najít, nepropadejte depresi a posuňte se na další hledaný obrázek! I nenalezení obrázku pro nás má nedocenitelnou hodnotu a pomůže nám v dalším vylepšování. Navíc nám můžete vynadat pomocí tlačítka **Issue**.
 
 
 ## Cíl hledání
-Aby pro nás byla data od daného uživatele relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, zda byste vyplnili alespoň dvacet hledání. Ideálních by bylo padesát, ale chápeme, že máte i jiné povinnosti než náš sběr dat, takže se na Vás nebudeme zlobit, pokud to bude méně. Ale aspoň těch dvacet, to by bylo fajn.
+Aby pro nás byla data od daného uživatele relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, zda byste vyplnili alespoň dvacet hledání. Ideálních by bylo padesát, ale chápeme, že máte i jiné povinnosti než náš sběr dat, takže se na Vás nebudeme zlobit, pokud to bude méně. Ale aspoň těch dvacet, to by bylo fajn. TODO : Dopsat vyplneni uvidi na pocitadle+ screenshot
 
 TODO: TEST RUN!!
-
-TODO: aby vyplnili alespon 20 + nejaky screenshot pocitadla az bude
 
 TODO : tlacitko ISSUE popsat
