@@ -14,6 +14,7 @@ Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků
 Software poskytuje dva způsoby vyhledávání:
 1. textový dotaz
 2. zpětná vazba
+
 Osvědčenou strategií je začínat dotaz pomocí textového dotazu (TODO: přidat příklad keywordů z printscreenu) a následně pokračovat pomocí poskytování zpětné vazby. 
 
 
