@@ -9,9 +9,8 @@ Po přihlášení se vám zobrazí tato stránka:
 
 TODO: pridat screenshot hlavni stranky
 
-Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků** (uprostřed & vpravo). Vaší úlohou je nalézt obrázek zobrazený v oknu ''target image'' v dolním rohu dotazovacího panelu. 
+Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků** (uprostřed & vpravo). Rádi bychom, abyste našli obrázek zobrazený v oknu **target image** v dolním rohu dotazovacího panelu. K tomu jsme připravili dva způsoby pro hledání:
 
-Software poskytuje dva způsoby vyhledávání:
 1. textový dotaz
 2. zpětná vazba
 
@@ -19,23 +18,30 @@ Osvědčenou strategií je začínat dotaz pomocí textového dotazu (TODO: při
 
 
 ### Textový dotaz 
-Pro textový dotaz slouží bílé políčko v levé části displeje označené ''Text queries''. Dbejte na to, aby všechny klíčová slova byla vybrána z vyskakovací nabídky. Následně pokračujte kliknutím na tlačítko "Next display", čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit.
+Pro zadávání textového dotazu jsme nachystali bílé políčko v levé části displeje označené **Text queries**. Při zadávání slov Vám začnou vyskakovat nápovědy, které náš systém zná. Zkuste vybírat taková slova, která jsou našemu systému známá, jinak nebudou při konstrukci dotazu brána v potaz. Po popsání obrázku klikněte na tlačítko "Next display", čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit. 
+
+TODO: Pokud jste viděli na obrzáku XXX pak by mohl vypadat dotaz nějak takhle : OBRAZEK
 
 
 ### Zpětná vazba 
 Zpětná vazba je poskytována následovně:
 * nejprve si pozorně prohlédněte obrázky v mřížce
 * pokud vám obrázek přijde podobný hledanému, označte jej levým kliknutím myši,
-* po výběru nejpodobnějších obrázků klikněte na tlačítko ''Next display'', čímž se přepočítá mřížka výsledků.
+* po výběru nejpodobnějších obrázků klikněte na tlačítko **Next display**, čímž se přepočítá mřížka výsledků.
+
+TODO: Jak vypada olajkovany obrazek
 
 ### Nalezení hledaného snímku
 Pokud si myslíte, že jste nalezli hledaný obrázek nebo obrázek ze stejného videa/scény, pak klikněte na tlačítko "S" (submit), které se vám zobrazí při najetí myši nad obrázek. Poté se vám zobrazí informace, zda byl obrázek přesně ten hledaný, nebo je alespoň z hledané scény nebo videa.
 
+TODO: Screenshot co se ukaze kdyz spravne submitnu
 
 ### Nový dotaz
-Pokud jste našli hledaný obrázek nebo jste již frustrovaní z toho stávajícího, pak použijte tlačítko ''New search'' pro načtení dalšího hledaného obrázku.
+Pokud jste našli hledaný obrázek nebo jste již frustrovaní z toho stávajícího, pak použijte tlačítko **New search** pro načtení dalšího hledaného obrázku.
+
+TODO : screenshot
 
 
 ### Cena útěchy
-Pokud obrázek nemůžete najít, nepropadejte depresi a posuňte se na další obrázek! I nenalezení obrázku pro nás má nedocenitelnou hodnotu a pomůže nám v dalším vylepšování. 
+Pokud obrázek nemůžete najít, nepropadejte depresi a posuňte se na další hledaný obrázek! I nenalezení obrázku pro nás má nedocenitelnou hodnotu a pomůže nám v dalším vylepšování. 
 
