@@ -60,5 +60,5 @@ Aby pro nás byla data od daného uživatele relevantní, je potřeba, aby jich 
 
 
 ## Všechno je to anonymní aka my to na Vás nebonznem
-Data jsou stoprocentně anonymní a budou sloužit pouze k vědeckým účelům a nebudou poskytována žádné třetí straně. Výsledkem budou pouze anonymní grafy a tabulky, které se (doufejme) stanou pouze součástí věděckého článku. Tudíž se nemusíte bát, že pokud v našem nástroji zakliknete třikrát červenou židli a dvakrát černou skříň, že Vás bude Google nebo Facebook následující tři týdny otravovat s nábytkem!
+Data jsou stoprocentně anonymní, budou sloužit pouze k vědeckým účelům a nebudou poskytována žádné třetí straně. Výsledkem budou pouze anonymní grafy a tabulky, které se (doufejme) stanou pouze součástí věděckého článku. Tudíž se nemusíte bát, že pokud v našem nástroji zakliknete třikrát červenou židli a dvakrát černou skříň, že Vás bude Google nebo Facebook následující tři týdny otravovat s nábytkem!
 TODO: TEST RUN!!
