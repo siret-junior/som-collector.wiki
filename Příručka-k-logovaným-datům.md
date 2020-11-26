@@ -8,7 +8,7 @@ Tím se vygeneruje soubor `result_<UZIVATELSKE_JMENO>.csv` s veškerými logy od
 
 ## Legenda
 Popis jednotlivých sloupců:
-* type - typ uživatelské interakce
+* type - typ uživatelské interakce; typy: reset, text, feedback, quess, issue
 * display_type - typ displeje, ze kterého byla vykonána uživatelská akce
 * user - jméno uživatele
 * current_search_iteration - displej od posledního zadání textového dotazu
