@@ -36,5 +36,5 @@ Pokud jste našli hledaný obrázek nebo jste již frustrovaní z toho stávají
 
 
 ### Cena útěchy
-Pokud obrázek nemůžete najít, nezoufejte a posuňte se na další obrázek! I nenalezení obrázku pro nás má nedocenitelnou hodnotu.
+Pokud obrázek nemůžete najít, nepropadejte depresi a posuňte se na další obrázek! I nenalezení obrázku pro nás má nedocenitelnou hodnotu a pomůže nám v dalším vylepšování. 
 
