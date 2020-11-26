@@ -9,7 +9,7 @@ Po přihlášení se vám zobrazí tato stránka:
 
 TODO: pridat screenshot hlavni stranky
 
-Stránka se skládá z dotazovacího panelu (vlevo) a mřížky výsledků (uprostřed & vpravo). Vaší úlohou je nalézt obrázek zobrazený v oknu ''target image'' v dolním rohu dotazovacího panelu. 
+Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků** (uprostřed & vpravo). Vaší úlohou je nalézt obrázek zobrazený v oknu ''target image'' v dolním rohu dotazovacího panelu. 
 
 Software poskytuje dva způsoby vyhledávání:
 1. textový dotaz
@@ -36,4 +36,5 @@ Pokud jste našli hledaný obrázek nebo jste již frustrovaní z toho stávají
 
 
 ### Cena útěchy
-Pokud obrázek nemůžete najít, nezoufejte a posuňte se dál! I nenalezení obrázku pro nás má cenou hodnotu!
+Pokud obrázek nemůžete najít, nezoufejte a posuňte se na další obrázek! I nenalezení obrázku pro nás má nedocenitelnou hodnotu.
+
