@@ -23,7 +23,7 @@ Pro zadávání textového dotazu jsme nachystali bílé políčko v levé čás
 
 Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadají vesele, pak by mohl textový dotaz vypadat třeba nějak takto:
 
-![Textový dotaz](https://github.com/Anophel/SOMCollector/blob/master/media/text_query.jpg)
+![Textový dotaz](https://github.com/Anophel/SOMCollector/blob/master/media/text_query.gif)
 
 
 
