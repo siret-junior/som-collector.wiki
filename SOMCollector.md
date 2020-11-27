@@ -18,7 +18,7 @@ Osvědčenou strategií je začínat dotaz pomocí textového dotazu a následn�
 
 
 ### Textový dotaz 
-Pro zadávání textového dotazu jsme nachystali bílé políčko v levé části displeje označené **Textový dotaz**. Při zadávání slov Vám začnou vyskakovat nápovědy, které náš systém zná. Zkuste vybírat taková slova, která jsou našemu systému známá, jinak nebudou při konstrukci dotazu brána v potaz. Po popsání obrázku klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit, ale nezapomeňte, že poté musíte znovu kliknout na tlačítko **Pokračovat**.
+Pro zadávání textového dotazu jsme nachystali bílé políčko v levé části displeje označené **Textový dotaz**. Textový dotaz je aktuálně možné zadávat pouze v anglickém jazyce. Při zadávání slov Vám začnou vyskakovat nápovědy, které náš systém zná. Zkuste vybírat taková slova, která jsou našemu systému známá, jinak nebudou při konstrukci dotazu brána v potaz. Po popsání obrázku klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit, ale nezapomeňte, že poté musíte znovu kliknout na tlačítko **Pokračovat**.
 
 
 Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadají vesele, pak by mohl textový dotaz vypadat třeba nějak takto:
