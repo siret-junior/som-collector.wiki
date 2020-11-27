@@ -6,7 +6,7 @@ Pro přihlášení potřebujete unikátní **jméno, heslo a adresu SOMCollector
 
 ## Jak se zúčastnit
 Po přihlášení se Vám zobrazí tato stránka:
-https://github.com/Anophel/SOMCollector/blob/master/media/main.jpg
+
 ![Hlavní stránka](https://github.com/Anophel/SOMCollector/blob/master/media/main.jpg)
 
 Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků** (uprostřed & vpravo). Vaším úkolem je najít obrázek zobrazený v oknu **target image** v dolním rohu dotazovacího panelu. K tomu jsme připravili dva způsoby pro hledání:
@@ -22,6 +22,7 @@ Pro zadávání textového dotazu jsme nachystali bílé políčko v levé čás
 
 
 Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadají šťastně, pak by mohl textový dotaz vypadat třeba nějak takto:
+
 ![Textový dotaz](https://github.com/Anophel/SOMCollector/blob/master/media/text_query.jpg)
 
 
