@@ -36,3 +36,6 @@ Poté následují informace o jednotlivých obrázcích z displeje, kde X předs
 * DX_distance_to_target - kosinová vzdálenost k hledanému obrázku
 * DX_score - score obrázku po aplikaci textového dotazu/feedbacku
 
+Poté nasledují sloupce, kde je vypočítán histogram vzdáleností mezi obrázkama na displeji. Tento histogram je rozdělen na 100 "přihrádek".
+
+Poslední sloupce guess_id, guess_shot, guess_video jsou pro akci GUESS, kdy uživatel klikne na tlačítko "Submit". V těchto sloupcích jsou informace o tipovaném obrázku, jeho id, shot do kterého patří a video do kterého patří.
