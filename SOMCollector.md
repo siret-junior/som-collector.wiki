@@ -1,8 +1,8 @@
 # Úvod
-SOMCollector je pomocný software vyvíjený výzkumným týmem SIRET pod záštitou MFF UK. Hlavním záměrem tohoto softwaru je nasbírat data od reálných uživatelů, která pomohou k vytvoření modelu chování reálného uživatele pomocí nejnovějších trendů v oblasti strojového učení. **Veškerý sběr dat je anonymní.**
+_SOMCollector_ je pomocný software vyvíjený výzkumným týmem SIRET pod záštitou MFF UK. Hlavním záměrem tohoto softwaru je nasbírat data od reálných uživatelů, která pomohou k vytvoření modelu chování reálného uživatele pomocí nejnovějších trendů v oblasti strojového učení. **Veškerý sběr dat je anonymní.**
 
 ## Přihlášení
-Pro přihlášení je potřeba unikátní **jméno, heslo a adresu SOMCollectoru**. Pokud Vám jméno a heslo dosud nebylo poskytnuto, pak nezoufejte a kontaktujte nás na e-mailové adrese prtrikvesely (at) gmail.com. Jestliže jste šťastlivci, kteří již své jedinečné jméno i heslo mají, tak není na co čekat. Stačí se připojit a začít klikat!
+Pro přihlášení je potřeba unikátní **jméno, heslo a adresu _SOMCollectoru_**. Pokud Vám jméno a heslo dosud nebylo poskytnuto, pak nezoufejte a kontaktujte nás na e-mailové adrese prtrikvesely (at) gmail.com. Jestliže jste šťastlivci, kteří již své jedinečné jméno i heslo mají, tak není na co čekat. Stačí se připojit a začít klikat!
 
 ## Jak se zúčastnit
 Po přihlášení se Vám zobrazí tato stránka:
