@@ -61,9 +61,9 @@ Chceme, abyste se cítili pevni v kramflecích, a proto jsme pro Vás přichysta
 Poté kliknutím na **Nové hledání** začínají testovací kola. Po těchto testovacích kolech se znovu zobrazí stejný obrázek jako na obrázku výše. Ten již znamená, že následující kolo bude naostro. Poté znovu kliknutím na **Nové hledání** začne první hledání, které se již bude počítat do sběru dat. Tak hodně štěstí a šťastnou ruku!
 
 ## Cíl hledání
-Vaším cílem bude nasbírat co nejvíce zkušeností, a tím se dostat do co nejvyšší úrovně. Můžete dokonce soutěžit se svými přáteli nebo kolegy, kdo se dostal do vyšší úrovně. V jednom hledání dostanete 3 body za správně nalezený obrázek, 2 body za jiný obrázek z hledané scény a 1 bod za obrázek z videa. Pokud netipnete správný obrázek, tak se nic neděje a můžete hledat dál a získat i zbylé body. Aby pro nás byla data od Vás relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, zda byste dosáhli aspoň desáté úrovně. Pokud jste ale opravdoví hledači, tak se nezaleknete výzvy a dosáhnete aspoň sedmnácté úrovně. :-) 
+Vaším cílem bude nasbírat co nejvíce zkušeností (bodů), a tím se dostat na co nejvyšší úroveň. Se svými úspěchy se následně můžete předhánět mezi přáteli či kolegy. V jednom hledání můžete získat až 3 body za správně nalezený obrázek, 2 body za obrázek ze stejné scény jako hledaný obrázek a 1 bod za obrázek ze stejného videa. Pokud za Vámi odevzdaný obrázek nedostanete všechny 3 body, tak se nic neděje a můžete hledat dál a nahnat i zbylé body. Aby pro nás byla získaná data relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, abyste dosáhli alespoň desáté úrovně. Pokud jste ale opravdoví hledači, tak se nezaleknete výzvy a dosáhnete aspoň sedmnácté úrovně. :-) 
 
-Navíc pokaždé, když se Vám zvýší úroveň, se Vám zobrazí statistiky, jak si vedete.
+A to není vše milý Horste! Po každém zvýšení Vaší úrovně se zobrazí statistiky, jak si vedete.
 
 
 ## Všechno je to anonymní aka my to na Vás nebonznem
