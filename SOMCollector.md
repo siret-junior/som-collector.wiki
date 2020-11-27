@@ -1,24 +1,24 @@
 # Úvod
-SOMCollector je pomocný software vyvíjený na MFF UK pod výzkumným týmem SIRET. Hlavním záměrem tohoto software je nasbírat data od reálných uživatelů, která pomohou k vytvoření modelu chování reálného uživatele pomocí nejnovějších trendů v oblasti strojového učení. **Veškerý sběr dat je anonymní.**
+SOMCollector je pomocný software vyvíjený výzkumným týmem SIRET pod záštitou MFF UK. Hlavním záměrem tohoto softwaru je nasbírat data od reálných uživatelů, která pomohou k vytvoření modelu chování reálného uživatele pomocí nejnovějších trendů v oblasti strojového učení. **Veškerý sběr dat je anonymní.**
 
 ## Přihlášení
-Pro přihlášení potřebujete unikátní **jméno, heslo a adresu SOMCollectoru**. Pokud Vám jméno a heslo dosud nebylo poskytnuto, pak nezoufejte a kontaktujte nás na emailové adrese prtrikvesely (at) gmail.com. Pokud jste šťastlivci, kteří už mají jméno i heslo, tak se stačí připojit a začít klikat!
+Pro přihlášení je potřeba unikátní **jméno, heslo a adresu SOMCollectoru**. Pokud Vám jméno a heslo dosud nebylo poskytnuto, pak nezoufejte a kontaktujte nás na e-mailové adrese prtrikvesely (at) gmail.com. Jestliže jste šťastlivci, kteří již své jedinečné jméno i heslo mají, tak není na co čekat. Stačí se připojit a začít klikat!
 
 ## Jak se zúčastnit
 Po přihlášení se Vám zobrazí tato stránka:
 
 ![Hlavní stránka](https://github.com/Anophel/SOMCollector/blob/master/media/main.jpg)
 
-Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků** (uprostřed & vpravo). Vaším úkolem je najít obrázek zobrazený v oknu **Hledaný obrázek** v dolním rohu dotazovacího panelu. K tomu jsme připravili dva způsoby pro hledání:
+Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků** (uprostřed a vpravo). Vaším úkolem je najít obrázek zobrazený v oknu **Hledaný obrázek** v dolním rohu dotazovacího panelu. K tomuto jsme připravili dva způsoby hledání:
 
 1. **textový dotaz**
 2. **zpětná vazba**
 
-Osvědčenou strategií je začínat dotaz pomocí textového dotazu a následně pokračovat pomocí poskytování zpětné vazby. 
+Osvědčenou strategií je začít dotaz pomocí textového dotazu a následně pokračovat pomocí poskytování zpětné vazby. 
 
 
 ### Textový dotaz 
-Pro zadávání textového dotazu jsme nachystali bílé políčko v levé části displeje označené **Textový dotaz**. Ten je aktuálně možné zadávat pouze v _anglickém_ jazyce. Při zadávání slov Vám začnou vyskakovat nápovědy, které náš systém zná. Zkuste vybírat taková slova, která jsou našemu systému známá, jinak nebudou při konstrukci dotazu brána v potaz. Po popsání obrázku klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit, ale nezapomeňte, že poté musíte znovu kliknout na tlačítko **Pokračovat**.
+Pro zadávání textového dotazu jsme nachystali bílé políčko v levé části displeje označené **Textový dotaz**. Při zadávání slov Vám začnou vyskakovat nápovědy, které náš systém zná. Zkuste vybírat taková slova, která jsou našemu systému známá, jinak nebudou při konstrukci dotazu brána v potaz. Po popsání obrázku klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit, ale nezapomeňte, že poté musíte znovu kliknout na tlačítko **Pokračovat**.
 
 
 Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadají vesele, pak by mohl textový dotaz vypadat třeba nějak takto:
