@@ -9,19 +9,19 @@ Po přihlášení se Vám zobrazí tato stránka:
 
 ![Hlavní stránka](https://github.com/Anophel/SOMCollector/blob/master/media/main.jpg)
 
-Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků** (uprostřed & vpravo). Vaším úkolem je najít obrázek zobrazený v oknu **target image** v dolním rohu dotazovacího panelu. K tomu jsme připravili dva způsoby pro hledání:
+Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků** (uprostřed & vpravo). Vaším úkolem je najít obrázek zobrazený v oknu **Hledaný obrázek** v dolním rohu dotazovacího panelu. K tomu jsme připravili dva způsoby pro hledání:
 
 1. **textový dotaz**
 2. **zpětná vazba**
 
-Osvědčenou strategií je začínat dotaz pomocí textového dotazu (TODO: přidat příklad keywordů z printscreenu) a následně pokračovat pomocí poskytování zpětné vazby. 
+Osvědčenou strategií je začínat dotaz pomocí textového dotazu a následně pokračovat pomocí poskytování zpětné vazby. 
 
 
 ### Textový dotaz 
-Pro zadávání textového dotazu jsme nachystali bílé políčko v levé části displeje označené **Text queries**. Při zadávání slov Vám začnou vyskakovat nápovědy, které náš systém zná. Zkuste vybírat taková slova, která jsou našemu systému známá, jinak nebudou při konstrukci dotazu brána v potaz. Po popsání obrázku klikněte na tlačítko **pokračovat**, čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit, ale nezapomeňte, že poté musíte znovu kliknout na tlačítko **pokračovat**.
+Pro zadávání textového dotazu jsme nachystali bílé políčko v levé části displeje označené **Textový dotaz**. Při zadávání slov Vám začnou vyskakovat nápovědy, které náš systém zná. Zkuste vybírat taková slova, která jsou našemu systému známá, jinak nebudou při konstrukci dotazu brána v potaz. Po popsání obrázku klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit, ale nezapomeňte, že poté musíte znovu kliknout na tlačítko **Pokračovat**.
 
 
-Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadají šťastně, pak by mohl textový dotaz vypadat třeba nějak takto:
+Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadají vesele, pak by mohl textový dotaz vypadat třeba nějak takto:
 
 ![Textový dotaz](https://github.com/Anophel/SOMCollector/blob/master/media/text_query.jpg)
 
@@ -31,8 +31,9 @@ Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadaj
 Zpětná vazba je poskytována následovně:
 * nejprve si pozorně prohlédněte obrázky v mřížce
 * pokud Vám obrázek přijde podobný hledanému, označte jej levým kliknutím myši (po kliknutí se na obrázku ukáže zelený trojúhelník v levém horním rohu, viz obrázek níže),
-* po výběru nejpodobnějších obrázků klikněte na tlačítko **pokračovat**, čímž se přepočítá mřížka výsledků.
+* po výběru nejpodobnějších obrázků klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků.
 * pokud si rozmyslíte jakýkoliv vybraný obrázek, tak je možné ho odoznačit opětovným kliknutím
+* tento postup můžete opakovat, dokud nenaleznete hledaný obrázek
 
 ![Pokud kliknete na obrázek levým tlačítkem myši, v levém horním rohu se zobrazí zelený trojúhelník](https://github.com/Anophel/SOMCollector/blob/testing/media/frame.jpg)
 
@@ -43,11 +44,11 @@ Pokud si myslíte, že jste nalezli hledaný obrázek nebo obrázek ze stejného
 ![Nalezení obrázku](https://github.com/Anophel/SOMCollector/blob/master/media/correct_submittion.jpg)
 
 ### Nový dotaz
-Pokud jste našli hledaný obrázek nebo jste již frustrovaní z toho stávajícího, pak použijte tlačítko **New search** pro načtení dalšího hledaného obrázku.
+Pokud jste našli hledaný obrázek nebo jste již frustrovaní z toho stávajícího, pak použijte tlačítko **Nové hledání** pro načtení dalšího hledaného obrázku.
 
 
 ### Špatný displej
-Pokud se Vám zobrazená mřížka výsledků nelíbí (výsledky nejsou relevantní), dejte nám vědět! I tento způsob zpětné vazby je pro nás důležitý, stačí kliknout na tlačítko **špatný displej** v levém dolním rohu.
+Pokud se Vám zobrazená mřížka výsledků nelíbí (výsledky nejsou relevantní), dejte nám vědět! I tento způsob zpětné vazby je pro nás důležitý, stačí kliknout na tlačítko **Špatný displej** v levém dolním rohu.
 
 
 ### Cena útěchy
@@ -63,9 +64,7 @@ Poté kliknutím na **Nové hledání** začínají testovací kola. Po těchto 
 ## Cíl hledání
 Vaším cílem bude nasbírat co nejvíce zkušeností, a tím se dostat do co nejvyšší úrovně. Můžete dokonce soutěžit se svými přáteli nebo kolegy, kdo se dostal do vyšší úrovně. V jednom hledání dostanete 3 body za správně nalezený obrázek, 2 body za jiný obrázek z hledané scény a 1 bod za obrázek z videa. Pokud netipnete správný obrázek, tak se nic neděje a můžete hledat dál a získat i zbylé body. Aby pro nás byla data od Vás relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, zda byste dosáhli aspoň desáté úrovně. Pokud jste ale opravdoví hledači, tak se nezaleknete výzvy a dosáhnete aspoň sedmnácté úrovně. :-) 
 
-Navíc pokaždé když se Vám zvýší úroveň, tak se Vám zobrazí statistiky, jak si vedete.
-
-TODO : screenshot počítadla a statistik
+Navíc pokaždé, když se Vám zvýší úroveň, se Vám zobrazí statistiky, jak si vedete.
 
 
 ## Všechno je to anonymní aka my to na Vás nebonznem
