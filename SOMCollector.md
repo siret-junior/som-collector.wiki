@@ -37,7 +37,7 @@ Zpětnou vazbu můžete poskytovat následovně:
 ![Pokud kliknete na obrázek levým tlačítkem myši, v levém horním rohu se zobrazí zelený trojúhelník](https://github.com/Anophel/SOMCollector/blob/testing/media/frame.jpg)
 
 ### Nalezení hledaného snímku
-Pokud si myslíte, že jste nalezli hledaný obrázek nebo obrázek ze stejného videa/scény, pak klikněte **na tlačítko "S" (submit)**, které se Vám zobrazí při najetí myši na obrázek (tlačítko "S" je vidět například na obrázku výše). Poté se Vám zobrazí informace, zda byl obrázek přesně ten hledaný, nebo je alespoň z hledané scény nebo videa.
+Pokud si myslíte, že jste nalezli hledaný obrázek nebo obrázek ze stejné scény/videa, pak klikněte **na tlačítko "S" (submit)**, které se Vám zobrazí při najetí myši na obrázek (tlačítko "S" je vidět i na obrázku výše). Poté se Vám zobrazí informace, zda byl obrázek přesně ten hledaný, nebo je alespoň z hledané scény nebo videa.
 
 
 ![Nalezení obrázku](https://github.com/Anophel/SOMCollector/blob/master/media/correct_submittion.jpg)
@@ -53,12 +53,14 @@ Pokud se Vám zobrazená mřížka výsledků nelíbí (výsledky nejsou relevan
 ### Cena útěchy
 Pokud obrázek nemůžete najít, nepropadejte špatné náladě a posuňte se na další hledaný obrázek! I nenalezení obrázku pro nás má nedocenitelnou hodnotu a pomůže nám v dalším vylepšování. 
 
-## Pro začátek raději jenom test
-Chceme, abyste se cítili pevni v kramflecích, a proto jsme pro Vás přichystali pro začátek dvě testovací hledání. Na nich si nejprve vyzkoušíte ovládání našeho nástroje. Začátek testovacího hledání je indikováno testovacím obrázkem:
+## Pro začátek radši jenom test
+Chceme, abyste se cítili pevni v kramflecích, a proto jsme pro Vás přichystali pro začátek dvě testovací hledání. Na nich si nejprve vyzkoušíte ovládání našeho nástroje. 
+
+Testovací hledání začíná tímto obrázkem:
 
 ![Nalezení obrázku](https://github.com/Anophel/SOMCollector/blob/master/media/target_image.jpg)
 
-Poté kliknutím na **Nové hledání** začínají testovací kola. Po těchto testovacích kolech se znovu zobrazí stejný obrázek jako na obrázku výše. Ten již znamená, že následující kolo bude naostro. Poté znovu kliknutím na **Nové hledání** začne první hledání, které se již bude počítat do sběru dat. Tak hodně štěstí a šťastnou ruku!
+Následně kliknutím na začínají testovací kola. Po dvou testovacích kolech se znovu zobrazí v okýnku nápis **Zde bude hledaný obrázek** (stejně jako na obrázku výše). To však již značí, že testovací kola jsou u konce a jedeme naostro! Opět stačí kliknout na **Nové hledání**, a pak už jen čistou mysl a šťastnou ruku!
 
 ## Cíl hledání
 Vaším cílem bude nasbírat co nejvíce zkušeností (bodů), a tím se dostat na co nejvyšší úroveň. Se svými úspěchy se následně můžete předhánět mezi přáteli či kolegy. V jednom hledání můžete získat až 3 body za správně nalezený obrázek, 2 body za obrázek ze stejné scény jako hledaný obrázek a 1 bod za obrázek ze stejného videa. Pokud za Vámi odevzdaný obrázek nedostanete všechny 3 body, tak se nic neděje a můžete hledat dál a nahnat i zbylé body. Aby pro nás byla získaná data relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, abyste dosáhli alespoň desáté úrovně. Pokud jste ale opravdoví hledači, tak se nezaleknete výzvy a dosáhnete aspoň sedmnácté úrovně. :-) 
