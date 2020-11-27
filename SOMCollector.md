@@ -14,8 +14,7 @@ Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků
 1. **textový dotaz**
 2. **zpětná vazba**
 
-Osvědčenou strategií je začít dotaz pomocí textového dotazu a následně pokračovat pomocí poskytování zpětné vazby. 
-
+Osvědčenou strategií hledání je začít textovým dotazem a následně pokračovat poskytováním zpětné vazby. 
 
 ### Textový dotaz 
 Pro zadávání textového dotazu jsme nachystali bílé políčko v levé části displeje označené **Textový dotaz**. Při zadávání slov Vám začnou vyskakovat nápovědy, které náš systém zná. Zkuste vybírat taková slova, která jsou našemu systému známá, jinak nebudou při konstrukci dotazu brána v potaz. Po popsání obrázku klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit, ale nezapomeňte, že poté musíte znovu kliknout na tlačítko **Pokračovat**.
