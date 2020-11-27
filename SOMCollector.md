@@ -2,12 +2,12 @@
 SOMCollector je pomocný software vyvíjený na MFF UK pod výzkumným týmem SIRET. Hlavním záměrem tohoto software je nasbírat data od reálných uživatelů, která pomohou k vytvoření modelu chování reálného uživatele pomocí nejnovějších trendů v oblasti strojového učení. **Veškerý sběr dat je anonymní.**
 
 ## Přihlášení
-Pro přihlášení potřebujete unikátní **jméno, heslo a adresu SOMCollectoru**. Pokud Vám jméno a heslo dosud nebylo poskytnuto, pak nezoufejte a kontaktujte nás na emailové adrese XXX (TODO). Pokud jste šťastlivci, kteří už mají jméno i heslo, tak se stačí připojit a začít klikat!
+Pro přihlášení potřebujete unikátní **jméno, heslo a adresu SOMCollectoru**. Pokud Vám jméno a heslo dosud nebylo poskytnuto, pak nezoufejte a kontaktujte nás na emailové adrese prtrikvesely (at) gmail.com. Pokud jste šťastlivci, kteří už mají jméno i heslo, tak se stačí připojit a začít klikat!
 
 ## Jak se zúčastnit
 Po přihlášení se Vám zobrazí tato stránka:
-
-TODO: pridat screenshot hlavni stranky
+https://github.com/Anophel/SOMCollector/blob/master/media/main.jpg
+![Hlavní stránka](https://github.com/Anophel/SOMCollector/blob/master/media/main.jpg)
 
 Stránka se skládá z **dotazovacího panelu** (vlevo) a **mřížky výsledků** (uprostřed & vpravo). Vaším úkolem je najít obrázek zobrazený v oknu **target image** v dolním rohu dotazovacího panelu. K tomu jsme připravili dva způsoby pro hledání:
 
@@ -20,7 +20,10 @@ Osvědčenou strategií je začínat dotaz pomocí textového dotazu (TODO: při
 ### Textový dotaz 
 Pro zadávání textového dotazu jsme nachystali bílé políčko v levé části displeje označené **Text queries**. Při zadávání slov Vám začnou vyskakovat nápovědy, které náš systém zná. Zkuste vybírat taková slova, která jsou našemu systému známá, jinak nebudou při konstrukci dotazu brána v potaz. Po popsání obrázku klikněte na tlačítko **pokračovat**, čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit, ale nezapomeňte, že poté musíte znovu kliknout na tlačítko **pokračovat**.
 
-TODO: Pokud jste viděli na obrzáku XXX pak by mohl vypadat dotaz nějak takhle : OBRAZEK
+
+Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadají šťastně, pak by mohl textový dotaz vypadat třeba nějak takto:
+![Textový dotaz](https://github.com/Anophel/SOMCollector/blob/master/media/text_query.jpg)
+
 
 
 ### Zpětná vazba 
@@ -35,7 +38,8 @@ Zpětná vazba je poskytována následovně:
 ### Nalezení hledaného snímku
 Pokud si myslíte, že jste nalezli hledaný obrázek nebo obrázek ze stejného videa/scény, pak klikněte **na tlačítko "S" (submit)**, které se Vám zobrazí při najetí myši na obrázek (tlačítko "S" je vidět například na obrázku výše). Poté se Vám zobrazí informace, zda byl obrázek přesně ten hledaný, nebo je alespoň z hledané scény nebo videa.
 
-TODO: Screenshot co se ukaze kdyz spravne submitnu
+
+![Nalezení obrázku](https://github.com/Anophel/SOMCollector/blob/master/media/correct_submittion.jpg)
 
 ### Nový dotaz
 Pokud jste našli hledaný obrázek nebo jste již frustrovaní z toho stávajícího, pak použijte tlačítko **New search** pro načtení dalšího hledaného obrázku.
@@ -51,8 +55,7 @@ Pokud obrázek nemůžete najít, nepropadejte špatné náladě a posuňte se n
 ## Pro začátek raději jenom test
 Chceme, abyste se cítili pevni v kramflecích, a proto jsme pro Vás přichystali pro začátek dvě testovací hledání. Na nich si nejprve vyzkoušíte ovládání našeho nástroje. Začátek testovacího hledání je indikováno testovacím obrázkem:
 
-TODO: screenshot target image testovacího kola
-
+![Nalezení obrázku](https://github.com/Anophel/SOMCollector/blob/master/media/target_image.jpg)
 
 Poté kliknutím na **Nové hledání** začínají testovací kola. Po těchto testovacích kolech se znovu zobrazí stejný obrázek jako na obrázku výše. Ten již znamená, že následující kolo bude naostro. Poté znovu kliknutím na **Nové hledání** začne první hledání, které se již bude počítat do sběru dat. Tak hodně štěstí a šťastnou ruku!
 
