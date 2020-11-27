@@ -28,11 +28,11 @@ Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadaj
 
 ### Zpětná vazba 
 Zpětná vazba je poskytována následovně:
-* nejprve si pozorně prohlédněte obrázky v mřížce
+* nejprve si pozorně prohlédněte obrázky v mřížce,
 * pokud Vám obrázek přijde podobný hledanému, označte jej levým kliknutím myši (po kliknutí se na obrázku ukáže zelený trojúhelník v levém horním rohu, viz obrázek níže),
-* po výběru nejpodobnějších obrázků klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků.
-* pokud si rozmyslíte jakýkoliv vybraný obrázek, tak je možné ho odoznačit opětovným kliknutím
-* tento postup můžete opakovat, dokud nenaleznete hledaný obrázek
+* po výběru nejpodobnějších obrázků klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků,
+* pokud si rozmyslíte jakýkoliv vybraný obrázek, tak je možné ho odoznačit opětovným kliknutím,
+* tento postup můžete opakovat, dokud nenaleznete hledaný obrázek.
 
 ![Pokud kliknete na obrázek levým tlačítkem myši, v levém horním rohu se zobrazí zelený trojúhelník](https://github.com/Anophel/SOMCollector/blob/testing/media/frame.jpg)
 
