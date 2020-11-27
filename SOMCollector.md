@@ -20,7 +20,7 @@ Osvědčenou strategií hledání je kombinace obou způsobů, a to začít text
 Pro zadávání textového dotazu jsme nachystali bílé políčko v levé části displeje označené **Textový dotaz**. Při zadávání slov Vám začnou vyskakovat nápovědy, které náš systém zná. Zkuste vybírat taková slova, která jsou našemu systému známá, jinak nebudou při konstrukci dotazu brána v potaz. Po popsání obrázku klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků. Textový dotaz můžete kdykoli v průběhu hledání změnit, ale nezapomeňte, že poté musíte znovu kliknout na tlačítko **Pokračovat**. V současnou chvíli podporuje SOMCollector klíčová slova **pouze v angličtině**.
 
 
-Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadají vesele, pak by mohl textový dotaz vypadat třeba nějak takto:
+Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadají vesele, pak by mohl textový dotaz vypadat třeba takto:
 
 ![Textový dotaz](https://github.com/Anophel/SOMCollector/blob/master/media/text_query.gif)
 
