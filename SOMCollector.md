@@ -29,7 +29,7 @@ Pokud byste například na obrázku viděli kočku a tučňáka, kteří vypadaj
 ### Zpětná vazba 
 Zpětná vazba je poskytována následovně:
 * nejprve si pozorně prohlédněte obrázky v mřížce,
-* pokud Vám obrázek přijde podobný hledanému, označte jej levým kliknutím myši (po kliknutí se na obrázku ukáže zelený trojúhelník v levém horním rohu, viz obrázek níže),
+* přijde-li Vám obrázek podobný hledanému, označte jej levým kliknutím myši (po kliknutí se na obrázku ukáže zelený trojúhelník v levém horním rohu, viz obrázek níže),
 * po výběru nejpodobnějších obrázků klikněte na tlačítko **Pokračovat**, čímž se přepočítá mřížka výsledků,
 * pokud si rozmyslíte jakýkoliv vybraný obrázek, tak je možné ho odoznačit opětovným kliknutím,
 * tento postup můžete opakovat, dokud nenaleznete hledaný obrázek.
