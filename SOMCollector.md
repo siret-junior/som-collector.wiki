@@ -60,7 +60,7 @@ Testovací hledání začíná tímto obrázkem:
 
 ![Nalezení obrázku](https://github.com/Anophel/SOMCollector/blob/master/media/target_image.jpg)
 
-Následně kliknutím na začínají testovací kola. Po dvou testovacích kolech se znovu zobrazí v okýnku nápis **Zde bude hledaný obrázek** (stejně jako na obrázku výše). To však již značí, že testovací kola jsou u konce a jedeme naostro! Opět stačí kliknout na **Nové hledání**, a pak už jen čistou mysl a šťastnou ruku!
+Následně kliknutím na **Nové hledání** začínají testovací kola. Po dvou testovacích kolech se znovu zobrazí v okýnku nápis **Zde bude hledaný obrázek** (stejně jako na obrázku výše). To však již značí, že testovací kola jsou u konce a jedeme naostro! Opět stačí kliknout na **Nové hledání**, a pak už jen čistou mysl a šťastnou ruku!
 
 ## Cíl hledání
 Vaším cílem bude nasbírat co nejvíce zkušeností (bodů), a tím se dostat na co nejvyšší úroveň. Se svými úspěchy se následně můžete předhánět mezi přáteli či kolegy. V jednom hledání můžete získat až 3 body za správně nalezený obrázek, 2 body za obrázek ze stejné scény jako hledaný obrázek a 1 bod za obrázek ze stejného videa. Pokud za Vámi odevzdaný obrázek nedostanete všechny 3 body, tak se nic neděje a můžete hledat dál a nahnat i zbylé body. Aby pro nás byla získaná data relevantní, je potřeba, aby jich nebylo příliš málo. Proto Vás chceme poprosit, abyste dosáhli alespoň desáté úrovně. Pokud jste ale opravdoví hledači, tak se nezaleknete výzvy a dosáhnete aspoň sedmnácté úrovně. :-) 
