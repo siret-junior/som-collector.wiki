@@ -70,3 +70,6 @@ A to není vše milý Horste! Po každém zvýšení Vaší úrovně se zobrazí
 
 ## Všechno je to anonymní aka my to na Vás nebonznem
 Data jsou stoprocentně anonymní, budou sloužit pouze k vědeckým účelům a nebudou poskytovány žádné třetí straně. Tudíž se nemusíte bát, že pokud v našem nástroji zakliknete třikrát červenou židli a dvakrát černou skříň, že Vás bude Google nebo Facebook následující tři týdny otravovat s reklamou na nábytek!
+
+## Nenechte se unavit!
+Pokud bylo hledání náročné a stále jste nenasbírali tolik bodů, kolik byste si představovali, můžete _SOMCollector_ vypnout a vrátit se k němu později. Stačí, abyste zadali stejné jméno i heslo a _SOMCollector_ si bude pamatovat Váš pokrok.
