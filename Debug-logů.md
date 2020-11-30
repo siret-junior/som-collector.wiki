@@ -11,4 +11,4 @@ Po kliknutí na tlačítko **Zobrazit předchozí displej** se zobrazí předcho
 Po kliknutí na tlačítko **Zobrazit předchozí histogram** se zobrazí předchozí zalogovaný histogram.
 
 ## Účel okna
-Okna slouží pouze k ověření, zda se data logují korektně. Veškeré info v modalovým oknech je totiž načítáno čistě z logového souboru a nijak se nekouká do vnitřího stavu __SOMCollectoru__.
+Okna slouží pouze k ověření, zda se data logují korektně. Veškeré info v modalovým oknech je totiž načítáno čistě z logového souboru a nijak se nekouká do vnitřího stavu _SOMCollectoru_.
