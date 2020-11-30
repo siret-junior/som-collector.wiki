@@ -1,11 +1,14 @@
 # Debugging 
-Pro debugování logů jsme připravili speciální modalové okno.
+Pro debugování logů jsme připravili speciální modalová okna.
 
 ## Odkrytí tlačítka pro otevření modalového okna
-Tlačítko je obyčejným smrtelníkům skryto, aby neodvádělo pozornost od sběru dat. Pro odkrytí tlačítka otevřete prohlížečovou konzoli (např. stisknutím tlačítka F12) a vepište `toggleDebug()`. Tím se vám zobrazí tlačítko **SHOW PREVIOUS DISPLAY**.
+Tlačítko je obyčejným smrtelníkům skryto, aby neodvádělo pozornost od sběru dat. Pro odkrytí tlačítek otevřete prohlížečovou konzoli (např. stisknutím tlačítka F12) a vepište `toggleDebug()`. Tím se vám zobrazí tlačítko **Zobrazit předchozí displej** a **Zobrazit předchozí histogram**.
 
-## Previous Display
-Po kliknutí na tlačítko **SHOW PREVIOUS DISPLAY** se zobrazí předchozí zalogovaný displej - v horní části zalogovaný hledaný obrázek, ve zbytku okna zalogovaná mřížka displejů. U každého obrázků v mřížce je zároveň také číslo, které odpovídá _cosine similarity_ mezi daným obrázkem a hledaným obrázkem.
+## Předchozí Displej
+Po kliknutí na tlačítko **Zobrazit předchozí displej** se zobrazí předchozí zalogovaný displej - v horní části zalogovaný hledaný obrázek, ve zbytku okna zalogovaná mřížka displejů. U každého obrázku v mřížce je zároveň také číslo, které odpovídá _cosine similarity_ mezi daným obrázkem a hledaným obrázkem.
+
+## Předchozí histogram
+Po kliknutí na tlačítko **Zobrazit předchozí histogram** se zobrazí předchozí zalogovaný histogram.
 
 ## Účel okna
-Okno slouží pouze k ověření, zda se data logují korektně. Veškeré info v modalovém okně je totiž načítáno čistě z logového souboru a nijak se nekouká do vnitřího stavu SOMCollectoru.
+Okna slouží pouze k ověření, zda se data logují korektně. Veškeré info v modalovým oknech je totiž načítáno čistě z logového souboru a nijak se nekouká do vnitřího stavu __SOMCollectoru__.
